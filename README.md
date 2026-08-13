@@ -5,7 +5,7 @@
 
 ## 💫 Sobre Mim:
 
-Fala, pessoal! 👋 Eu sou o Wesley, focado em Desenvolvimento de Sistemas e Gestão de Projetos.
+Focado em Desenvolvimento de Sistemas e Gestão de Projetos.
 
 Tenho facilidade em unir pensamento analítico e criativo para resolver problemas reais. Meu foco é construir arquiteturas de software sólidas, transformar regras de negócio complexas em operações eficientes e entregar soluções de ponta a ponta.
 
